@@ -1,3 +1,4 @@
+#pragma once
 #include <cstddef>
 #include <iostream>
 #include <iterator>
@@ -9,7 +10,6 @@
 #include <type_traits>
 #include <utility>
 #include <vector>
-
 #define DLOG_FMT(s) \
     [] { struct F_ { static constexpr std::string_view str() { return s; } }; return F_{}; }()
 
